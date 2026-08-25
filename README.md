@@ -24,14 +24,14 @@ Monday, Wednesday, Friday: 08:00am--08:50am in Barnard Hall 108
 |    6   	| Wednesday, September 30, 2026 	|                                      deadlocks                                      	|                     	|        	|
 |    6   	|    Friday, October 2, 2026    	|                 Reader writer problem and Producer/Consumer Problem                 	|                     	|        	|
 |    7   	|    Monday, October 5, 2026    	|                                 PThread programming                                 	|                     	|        	|
-|    7   	|   Wednesday, October 7, 2026  	|                   Threads, Concurrency and Mutual Exclusion, Notes                  	|                     	|        	|
+|    7   	|   Wednesday, October 7, 2026  	|                   Threads, Concurrency and Mutual Exclusion                          	|                     	|        	|
 |    7   	|    Friday, October 9, 2026    	|                                   File Management                                   	|                     	|        	|
 |    8   	|    Monday, October 12, 2026   	|                                   File Management                                   	|                     	|        	|
 |    8   	|  Wednesday, October 14, 2026  	|                                  Device Management                                  	|                     	|        	|
 |    8   	|    Friday, October 16, 2026   	|                                  Device Management                                  	|                     	|        	|
 |    9   	|    Monday, October 19, 2026   	|                                  Device Management                                  	|                     	|        	|
 |    9   	|  Wednesday, October 21, 2026  	|             Test 2; one Letter sized cheat sheet is allowed (Tentative)             	|                     	|        	|
-|    9   	|    Friday, October 23, 2026   	|                            Device Management Notes, RAID                            	|                     	|        	|
+|    9   	|    Friday, October 23, 2026   	|                            Device Management, RAID                                  	|                     	|        	|
 |   10   	|    Monday, October 26, 2026   	|                       Security, Diffie-Hellman algorithm, RSA                       	|                     	|        	|
 |   10   	|  Wednesday, October 28, 2026  	|                                                                                     	|                     	|        	|
 |   10   	|    Friday, October 30, 2026   	|                                                                                     	|                     	|        	|
