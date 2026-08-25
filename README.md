@@ -4,6 +4,57 @@ CSCI460 Fall 2025
 ## Course schedule
 The schedule is subject to change.
 Monday, Wednesday, Friday: 08:00am--08:50am in Barnard Hall 108
+| Week # 	|              Date             	|                                    Lecture Topic                                    	| Recommended reading 	| HW due 	|
+|:------:	|:-----------------------------:	|:-----------------------------------------------------------------------------------:	|:-------------------:	|:------:	|
+|    1   	|   Wednesday, August 26, 2026  	|                                     Introduction                                    	|                     	|        	|
+|    1   	|    Friday, August 28, 2026    	| History of OS development...Early memory management, static and dynamic partition   	|                     	|        	|
+|    2   	|    Monday, August 31, 2026    	|                               Recent memory management                              	|                     	|        	|
+|    2   	|  Wednesday, September 2, 2026 	|                               Recent memory management                              	|                     	|        	|
+|    2   	|   Friday, September 4, 2026   	|                                    Virtual Memory                                   	|                     	|        	|
+|    3   	|   Monday, September 7, 2026   	|                      Labor Day (no   classes, offices closed)                       	|                     	|        	|
+|    3   	|  Wednesday, September 9, 2026 	|                      Processor management: Process and Control                      	|                     	|        	|
+|    3   	|   Friday, September 11, 2026  	|                                 Processor management                                	|                     	|        	|
+|    4   	|   Monday, September 14, 2026  	|                                 Processor management                                	|                     	|        	|
+|    4   	| Wednesday, September 16, 2026 	|                                 Processor management                                	|                     	|        	|
+|    4   	|   Friday, September 18, 2026  	|                                 Processor management                                	|                     	|        	|
+|    5   	|   Monday, September 21, 2026  	|                               deadlocks and starvation                              	|                     	|        	|
+|    5   	| Wednesday, September 23, 2026 	|             Test 1; one Letter sized cheat sheet is allowed (Tentative)             	|                     	|        	|
+|    5   	|   Friday, September 25, 2026  	|                                      deadlocks                                      	|                     	|        	|
+|    6   	|   Monday, September 28, 2026  	|                                      deadlocks                                      	|                     	|        	|
+|    6   	| Wednesday, September 30, 2026 	|                                      deadlocks                                      	|                     	|        	|
+|    6   	|    Friday, October 2, 2026    	|                 Reader writer problem and Producer/Consumer Problem                 	|                     	|        	|
+|    7   	|    Monday, October 5, 2026    	|                                 PThread programming                                 	|                     	|        	|
+|    7   	|   Wednesday, October 7, 2026  	|                   Threads, Concurrency and Mutual Exclusion, Notes                  	|                     	|        	|
+|    7   	|    Friday, October 9, 2026    	|                                   File Management                                   	|                     	|        	|
+|    8   	|    Monday, October 12, 2026   	|                                   File Management                                   	|                     	|        	|
+|    8   	|  Wednesday, October 14, 2026  	|                                  Device Management                                  	|                     	|        	|
+|    8   	|    Friday, October 16, 2026   	|                                  Device Management                                  	|                     	|        	|
+|    9   	|    Monday, October 19, 2026   	|                                  Device Management                                  	|                     	|        	|
+|    9   	|  Wednesday, October 21, 2026  	|             Test 2; one Letter sized cheat sheet is allowed (Tentative)             	|                     	|        	|
+|    9   	|    Friday, October 23, 2026   	|                            Device Management Notes, RAID                            	|                     	|        	|
+|   10   	|    Monday, October 26, 2026   	|                       Security, Diffie-Hellman algorithm, RSA                       	|                     	|        	|
+|   10   	|  Wednesday, October 28, 2026  	|                                                                                     	|                     	|        	|
+|   10   	|    Friday, October 30, 2026   	|                                                                                     	|                     	|        	|
+|   11   	|    Monday, November 2, 2026   	|                                 RSA, Diffie-Hellman                                 	|                     	|        	|
+|   11   	|  Wednesday, November 4, 2026  	|                   Multiprocessor scheduling, Real-time scheduling                   	|                     	|        	|
+|   11   	|    Friday, November 6, 2026   	|                                 Real-time scheduling                                	|                     	|        	|
+|   12   	|    Monday, November 9, 2026   	|                                 Real-time scheduling                                	|                     	|        	|
+|   12   	|  Wednesday, November 11, 2026 	|                     Veteran's Day   (no classes, offices closed)                    	|                     	|        	|
+|   12   	|   Friday, November 13, 2026   	|                             Distributed mutual exclusion                            	|                     	|        	|
+|   13   	|   Monday, November 16, 2026   	|                        Distributed mutual exclusion                                  	|                     	|        	|
+|   13   	|  Wednesday, November 18, 2026 	|                    Distributed mutual exclusion, Queuing analysis                   	|                     	|        	|
+|   13   	|   Friday, November 20, 2026   	|                                                                                      	|                     	|        	|
+|   14   	|   Monday, November 23, 2026   	|                               Fall break - No classes                               	|                     	|        	|
+|   14   	|  Wednesday, November 25, 2026 	|                               Fall break - No classes                               	|                     	|        	|
+|   14   	|   Friday, November 27, 2026   	|                               Fall break - No classes                               	|                     	|        	|
+|   15   	|   Monday, November 30, 2026   	|                               Queuing analysis, Queue analysis                       	|                     	|        	|
+|   15   	|  Wednesday, December 2, 2026  	|                                                     	                                |                     	|        	|
+|   15   	|    Friday, December 4, 2026   	|             Test 3; one Letter sized cheat sheet is allowed (Tentative)             	|                     	|        	|
+|   16   	|    Monday, December 7, 2026   	|                             Final Project presentations                             	|                     	|        	|
+|   16   	|  Wednesday, December 9, 2026  	|                             Final Project presentations                             	|                     	|        	|
+|   16   	|   Friday, December 11, 2026   	|                             Final Project presentations                             	|                     	|        	|
+|   17   	|   Monday, December 14, 2026   	|                             ----------------------------                            	|                     	|        	|
+|   17   	|  Wednesday, December 16, 2026 	|                     Final Project presentations (08:00-09:50 AM)                    	|                     	|        	|
 
 ## Description
 - 3 credits
