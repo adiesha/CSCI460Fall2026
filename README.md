@@ -2,7 +2,7 @@
 CSCI460 Fall 2025
 
 ## Course schedule
-The schedule is subject to change.
+**The schedule is subject to change.**
 Monday, Wednesday, Friday: 08:00am--08:50am in Barnard Hall 108
 | Week # 	|              Date             	|                                    Lecture Topic                                    	| Recommended reading 	| HW due 	|
 |:------:	|:-----------------------------:	|:-----------------------------------------------------------------------------------:	|:-------------------:	|:------:	|
