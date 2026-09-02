@@ -6,9 +6,9 @@ CSCI460 Fall 2025
 Monday, Wednesday, Friday: 08:00am--08:50am in Barnard Hall 108
 | Week # 	|              Date             	|                                    Lecture Topic                                    	| Recommended reading 	| HW due 	|
 |:------:	|:-----------------------------:	|:-----------------------------------------------------------------------------------:	|:-------------------:	|:------:	|
-|    1   	|   Wednesday, August 26, 2026  	|                                     [Introduction](https://github.com/adiesha/CSCI460Fall2026/blob/master/Lectures/Lecture%2001/Introduction.pdf)                                    	|                     	|        	|
+|    1   	|   Wednesday, August 26, 2026  	|                                     [Introduction](https://github.com/adiesha/CSCI460Fall2026/blob/master/Lectures/Lecture%2001/Introduction.pdf)                                    	|  Read Chapter 2      	|        	|
 |    1   	|    Friday, August 28, 2026    	| [Overview](https://github.com/adiesha/CSCI460Fall2026/blob/master/Lectures/Lecture%2001/Overview.pdf)   	      |                     	|        	|
-|    2   	|    Monday, August 31, 2026    	|                               [Memory Management](https://github.com/adiesha/CSCI460Fall2026/blob/master/Lectures/Lecture%2002/Memory%20Management.pdf)                              	|                     	|        	|
+|    2   	|    Monday, August 31, 2026    	|                               [Memory Management](https://github.com/adiesha/CSCI460Fall2026/blob/master/Lectures/Lecture%2002/Memory%20Management.pdf)                              	|  Read Chapter 7-8    	|        	|
 |    2   	|  Wednesday, September 2, 2026 	|                               Memory management cont..                              	|                     	|        	|
 |    2   	|   Friday, September 4, 2026   	|                                    Virtual Memory                                   	|                     	|        	|
 |    3   	|   Monday, September 7, 2026   	|                      Labor Day (no   classes, offices closed)                       	|                     	|        	|
