@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Georgia','Times New Roman',serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1530"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+<pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#5EEAD4" opacity="0.04"/></pattern>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#dots)"/>
+<text x="100" y="96" fill="#5EEAD4" font-size="20" font-weight="600" letter-spacing="6" font-family="'Segoe UI',Arial,sans-serif">PAGING · DATA STRUCTURES</text>
+<text x="96" y="172" fill="#F2F5FB" font-size="66" font-weight="800" letter-spacing="-1" font-family="'Segoe UI',Arial,sans-serif">Data Structures at Epoch (f)</text>
+<rect x="100" y="192" width="200" height="6" rx="3" fill="url(#rule)"/>
+<text x="100" y="244" fill="#93A0B8" font-size="25" font-family="'Segoe UI',Arial,sans-serif">A page table per process (page → frame), plus the OS list of frames still free.</text>
+<rect x="170" y="380" width="150" height="216" rx="8" fill="none" stroke="#7FC6E8" stroke-width="2"/>
+<rect x="175" y="385" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="245.0" y="416.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="150" y="415.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<line x1="170" y1="434" x2="320" y2="434" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="175" y="439" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="245.0" y="470.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="150" y="469.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<line x1="170" y1="488" x2="320" y2="488" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="175" y="493" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="245.0" y="524.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">2</text>
+<text x="150" y="523.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">2</text>
+<line x1="170" y1="542" x2="320" y2="542" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="175" y="547" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="245.0" y="578.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">3</text>
+<text x="150" y="577.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">3</text>
+<text x="245.0" y="636" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">Process A</text>
+<text x="245.0" y="666" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">page table</text>
+<rect x="530" y="380" width="150" height="162" rx="8" fill="none" stroke="#7FC6E8" stroke-width="2"/>
+<rect x="535" y="385" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="0.22" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.4"/>
+<text x="605.0" y="416.0" fill="#5B7688" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">—</text>
+<text x="510" y="415.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<line x1="530" y1="434" x2="680" y2="434" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="535" y="439" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="0.22" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.4"/>
+<text x="605.0" y="470.0" fill="#5B7688" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">—</text>
+<text x="510" y="469.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<line x1="530" y1="488" x2="680" y2="488" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="535" y="493" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="0.22" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.4"/>
+<text x="605.0" y="524.0" fill="#5B7688" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">—</text>
+<text x="510" y="523.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">2</text>
+<text x="605.0" y="582" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">Process B</text>
+<text x="605.0" y="612" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">page table</text>
+<rect x="890" y="380" width="150" height="216" rx="8" fill="none" stroke="#7FC6E8" stroke-width="2"/>
+<rect x="895" y="385" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="965.0" y="416.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">7</text>
+<text x="870" y="415.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<line x1="890" y1="434" x2="1040" y2="434" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="895" y="439" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="965.0" y="470.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">8</text>
+<text x="870" y="469.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<line x1="890" y1="488" x2="1040" y2="488" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="895" y="493" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="965.0" y="524.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">9</text>
+<text x="870" y="523.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">2</text>
+<line x1="890" y1="542" x2="1040" y2="542" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="895" y="547" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="965.0" y="578.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">10</text>
+<text x="870" y="577.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">3</text>
+<text x="965.0" y="636" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">Process C</text>
+<text x="965.0" y="666" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">page table</text>
+<rect x="1250" y="380" width="150" height="270" rx="8" fill="none" stroke="#7FC6E8" stroke-width="2"/>
+<rect x="1255" y="385" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="1325.0" y="416.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">4</text>
+<text x="1230" y="415.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<line x1="1250" y1="434" x2="1400" y2="434" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="1255" y="439" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="1325.0" y="470.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">5</text>
+<text x="1230" y="469.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<line x1="1250" y1="488" x2="1400" y2="488" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="1255" y="493" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="1325.0" y="524.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">6</text>
+<text x="1230" y="523.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">2</text>
+<line x1="1250" y1="542" x2="1400" y2="542" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="1255" y="547" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="1325.0" y="578.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">11</text>
+<text x="1230" y="577.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">3</text>
+<line x1="1250" y1="596" x2="1400" y2="596" stroke="#7FC6E8" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="1255" y="601" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="1325.0" y="632.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">12</text>
+<text x="1230" y="631.0" fill="#93A0B8" font-size="22" font-weight="700" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">4</text>
+<text x="1325.0" y="690" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">Process D</text>
+<text x="1325.0" y="720" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">page table</text>
+<rect x="1610" y="380" width="150" height="108" rx="8" fill="none" stroke="#5EEAD4" stroke-width="2"/>
+<rect x="1615" y="385" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="1685.0" y="416.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">13</text>
+<line x1="1610" y1="434" x2="1760" y2="434" stroke="#5EEAD4" stroke-width="1.4" stroke-opacity="0.6"/>
+<rect x="1615" y="439" width="140" height="44" rx="4" fill="#BFE8FA" fill-opacity="1.0" stroke="#7FC6E8" stroke-width="1" stroke-opacity="0.9"/>
+<text x="1685.0" y="470.0" fill="#0A2233" font-size="26" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">14</text>
+<text x="1685.0" y="528" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">Free frame</text>
+<text x="1685.0" y="558" fill="#F2F5FB" font-size="24" font-weight="700" text-anchor="middle">list</text>
+<text x="605.0" y="364" fill="#93A0B8" font-size="15" text-anchor="middle" font-style="italic" font-family="'Segoe UI',Arial,sans-serif">swapped out</text>
+<text x="1325.0" y="364" fill="#FB7185" font-size="15" text-anchor="middle" font-style="italic" font-family="'Segoe UI',Arial,sans-serif">scattered frames</text>
+<text x="960.0" y="1004" fill="#93A0B8" font-size="20" text-anchor="middle" font-style="italic">Data structures for the paging example at time epoch (f).</text>
+</svg>

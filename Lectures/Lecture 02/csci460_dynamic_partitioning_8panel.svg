@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1530"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+<pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#5EEAD4" opacity="0.04"/></pattern>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#dots)"/>
+<text x="100" y="86" fill="#5EEAD4" font-size="19" font-weight="600" letter-spacing="6">DYNAMIC PARTITIONING · EXTERNAL FRAGMENTATION</text>
+<text x="96" y="156" fill="#F2F5FB" font-size="58" font-weight="800" letter-spacing="-1">The Effect of Dynamic Partitioning</text>
+<rect x="100" y="176" width="200" height="6" rx="3" fill="url(#rule)"/>
+<text x="100" y="222" fill="#93A0B8" font-size="23">64 MB memory: loading and swapping leave a growing scatter of small holes.</text>
+<rect x="254.0" y="268" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="300" y="281.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="300" y="296.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<path d="M 348.0 268 C 353.5 268 353.5 285.4 359.0 285.4 C 353.5 285.4 353.5 302.8 348.0 302.8" fill="none" stroke="#5EEAD4" stroke-width="1.4"/>
+<text x="366.0" y="290.4" fill="#5EEAD4" font-size="13" font-weight="700" text-anchor="start">8M</text>
+<rect x="254.0" y="302.8" width="92" height="243.59999999999997" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 348.0 302.8 C 353.5 302.8 353.5 424.6 359.0 424.6 C 353.5 424.6 353.5 546.4 348.0 546.4" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="366.0" y="429.6" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">56M</text>
+<rect x="251.0" y="265" width="98" height="284.4" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="300" y="576.4" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(a)</text>
+<text x="300" y="598.4" fill="#93A0B8" font-size="14" text-anchor="middle">initial</text>
+<rect x="654.0" y="268" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="700" y="281.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="700" y="296.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<rect x="654.0" y="302.8" width="92" height="87.0" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.6"/>
+<text x="700" y="351.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="middle">Process 1</text>
+<path d="M 748.0 302.8 C 753.5 302.8 753.5 346.3 759.0 346.3 C 753.5 346.3 753.5 389.8 748.0 389.8" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<text x="766.0" y="351.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="start">20M</text>
+<rect x="654.0" y="389.8" width="92" height="156.6" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 748.0 389.8 C 753.5 389.8 753.5 468.1 759.0 468.1 C 753.5 468.1 753.5 546.4 748.0 546.4" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="766.0" y="473.1" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">36M</text>
+<rect x="651.0" y="265" width="98" height="284.4" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="700" y="576.4" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(b)</text>
+<text x="700" y="598.4" fill="#93A0B8" font-size="14" text-anchor="middle">load P1</text>
+<rect x="1054.0" y="268" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="1100" y="281.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="1100" y="296.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<rect x="1054.0" y="302.8" width="92" height="87.0" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.6"/>
+<text x="1100" y="351.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="middle">Process 1</text>
+<path d="M 1148.0 302.8 C 1153.5 302.8 1153.5 346.3 1159.0 346.3 C 1153.5 346.3 1153.5 389.8 1148.0 389.8" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<text x="1166.0" y="351.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="start">20M</text>
+<rect x="1054.0" y="389.8" width="92" height="60.89999999999999" fill="#FBBF24" fill-opacity="0.16" stroke="#FBBF24" stroke-width="1.6"/>
+<text x="1100" y="425.25" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="middle">Process 2</text>
+<path d="M 1148.0 389.8 C 1153.5 389.8 1153.5 420.25 1159.0 420.25 C 1153.5 420.25 1153.5 450.7 1148.0 450.7" fill="none" stroke="#FBBF24" stroke-width="1.4"/>
+<text x="1166.0" y="425.25" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="start">14M</text>
+<rect x="1054.0" y="450.7" width="92" height="95.69999999999999" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1148.0 450.7 C 1153.5 450.7 1153.5 498.54999999999995 1159.0 498.54999999999995 C 1153.5 498.54999999999995 1153.5 546.4 1148.0 546.4" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1166.0" y="503.54999999999995" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">22M</text>
+<rect x="1051.0" y="265" width="98" height="284.4" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="1100" y="576.4" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(c)</text>
+<text x="1100" y="598.4" fill="#93A0B8" font-size="14" text-anchor="middle">load P2</text>
+<rect x="1454.0" y="268" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="1500" y="281.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="1500" y="296.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<rect x="1454.0" y="302.8" width="92" height="87.0" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.6"/>
+<text x="1500" y="351.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="middle">Process 1</text>
+<path d="M 1548.0 302.8 C 1553.5 302.8 1553.5 346.3 1559.0 346.3 C 1553.5 346.3 1553.5 389.8 1548.0 389.8" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<text x="1566.0" y="351.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="start">20M</text>
+<rect x="1454.0" y="389.8" width="92" height="60.89999999999999" fill="#FBBF24" fill-opacity="0.16" stroke="#FBBF24" stroke-width="1.6"/>
+<text x="1500" y="425.25" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="middle">Process 2</text>
+<path d="M 1548.0 389.8 C 1553.5 389.8 1553.5 420.25 1559.0 420.25 C 1553.5 420.25 1553.5 450.7 1548.0 450.7" fill="none" stroke="#FBBF24" stroke-width="1.4"/>
+<text x="1566.0" y="425.25" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="start">14M</text>
+<rect x="1454.0" y="450.7" width="92" height="78.3" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="1500" y="494.84999999999997" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="middle">Process 3</text>
+<path d="M 1548.0 450.7 C 1553.5 450.7 1553.5 489.85 1559.0 489.85 C 1553.5 489.85 1553.5 529.0 1548.0 529.0" fill="none" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="1566.0" y="494.85" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="start">18M</text>
+<rect x="1454.0" y="529.0" width="92" height="17.4" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1548.0 529.0 C 1553.5 529.0 1553.5 537.7 1559.0 537.7 C 1553.5 537.7 1553.5 546.4 1548.0 546.4" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1566.0" y="542.7" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">4M</text>
+<rect x="1451.0" y="265" width="98" height="284.4" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="1500" y="576.4" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(d)</text>
+<text x="1500" y="598.4" fill="#93A0B8" font-size="14" text-anchor="middle">load P3 — hole too small for P4</text>
+<rect x="254.0" y="628" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="300" y="641.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="300" y="656.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<rect x="254.0" y="662.8" width="92" height="87.0" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.6"/>
+<text x="300" y="711.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="middle">Process 1</text>
+<path d="M 348.0 662.8 C 353.5 662.8 353.5 706.3 359.0 706.3 C 353.5 706.3 353.5 749.8 348.0 749.8" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<text x="366.0" y="711.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="start">20M</text>
+<rect x="254.0" y="749.8" width="92" height="60.89999999999999" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 348.0 749.8 C 353.5 749.8 353.5 780.25 359.0 780.25 C 353.5 780.25 353.5 810.6999999999999 348.0 810.6999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="366.0" y="785.25" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">14M</text>
+<rect x="254.0" y="810.6999999999999" width="92" height="78.3" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="300" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="middle">Process 3</text>
+<path d="M 348.0 810.6999999999999 C 353.5 810.6999999999999 353.5 849.8499999999999 359.0 849.8499999999999 C 353.5 849.8499999999999 353.5 888.9999999999999 348.0 888.9999999999999" fill="none" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="366.0" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="start">18M</text>
+<rect x="254.0" y="888.9999999999999" width="92" height="17.4" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 348.0 888.9999999999999 C 353.5 888.9999999999999 353.5 897.6999999999998 359.0 897.6999999999998 C 353.5 897.6999999999998 353.5 906.3999999999999 348.0 906.3999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="366.0" y="902.6999999999998" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">4M</text>
+<rect x="251.0" y="625" width="98" height="284.39999999999986" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="300" y="936.3999999999999" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(e)</text>
+<text x="300" y="958.3999999999999" fill="#93A0B8" font-size="14" text-anchor="middle">swap out P2</text>
+<rect x="654.0" y="628" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="700" y="641.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="700" y="656.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<rect x="654.0" y="662.8" width="92" height="87.0" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.6"/>
+<text x="700" y="711.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="middle">Process 1</text>
+<path d="M 748.0 662.8 C 753.5 662.8 753.5 706.3 759.0 706.3 C 753.5 706.3 753.5 749.8 748.0 749.8" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<text x="766.0" y="711.3" fill="#38BDF8" font-size="13" font-weight="700" text-anchor="start">20M</text>
+<rect x="654.0" y="749.8" width="92" height="34.8" fill="#FB7185" fill-opacity="0.16" stroke="#FB7185" stroke-width="1.6"/>
+<text x="700" y="772.1999999999999" fill="#FB7185" font-size="13" font-weight="700" text-anchor="middle">Process 4</text>
+<path d="M 748.0 749.8 C 753.5 749.8 753.5 767.1999999999999 759.0 767.1999999999999 C 753.5 767.1999999999999 753.5 784.5999999999999 748.0 784.5999999999999" fill="none" stroke="#FB7185" stroke-width="1.4"/>
+<text x="766.0" y="772.1999999999999" fill="#FB7185" font-size="13" font-weight="700" text-anchor="start">8M</text>
+<rect x="654.0" y="784.5999999999999" width="92" height="26.099999999999998" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 748.0 784.5999999999999 C 753.5 784.5999999999999 753.5 797.6499999999999 759.0 797.6499999999999 C 753.5 797.6499999999999 753.5 810.6999999999999 748.0 810.6999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="766.0" y="802.6499999999999" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">6M</text>
+<rect x="654.0" y="810.6999999999999" width="92" height="78.3" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="700" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="middle">Process 3</text>
+<path d="M 748.0 810.6999999999999 C 753.5 810.6999999999999 753.5 849.8499999999999 759.0 849.8499999999999 C 753.5 849.8499999999999 753.5 888.9999999999999 748.0 888.9999999999999" fill="none" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="766.0" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="start">18M</text>
+<rect x="654.0" y="888.9999999999999" width="92" height="17.4" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 748.0 888.9999999999999 C 753.5 888.9999999999999 753.5 897.6999999999998 759.0 897.6999999999998 C 753.5 897.6999999999998 753.5 906.3999999999999 748.0 906.3999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="766.0" y="902.6999999999998" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">4M</text>
+<rect x="651.0" y="625" width="98" height="284.39999999999986" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="700" y="936.3999999999999" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(f)</text>
+<text x="700" y="958.3999999999999" fill="#93A0B8" font-size="14" text-anchor="middle">load P4</text>
+<rect x="1054.0" y="628" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="1100" y="641.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="1100" y="656.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<rect x="1054.0" y="662.8" width="92" height="87.0" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1148.0 662.8 C 1153.5 662.8 1153.5 706.3 1159.0 706.3 C 1153.5 706.3 1153.5 749.8 1148.0 749.8" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1166.0" y="711.3" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">20M</text>
+<rect x="1054.0" y="749.8" width="92" height="34.8" fill="#FB7185" fill-opacity="0.16" stroke="#FB7185" stroke-width="1.6"/>
+<text x="1100" y="772.1999999999999" fill="#FB7185" font-size="13" font-weight="700" text-anchor="middle">Process 4</text>
+<path d="M 1148.0 749.8 C 1153.5 749.8 1153.5 767.1999999999999 1159.0 767.1999999999999 C 1153.5 767.1999999999999 1153.5 784.5999999999999 1148.0 784.5999999999999" fill="none" stroke="#FB7185" stroke-width="1.4"/>
+<text x="1166.0" y="772.1999999999999" fill="#FB7185" font-size="13" font-weight="700" text-anchor="start">8M</text>
+<rect x="1054.0" y="784.5999999999999" width="92" height="26.099999999999998" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1148.0 784.5999999999999 C 1153.5 784.5999999999999 1153.5 797.6499999999999 1159.0 797.6499999999999 C 1153.5 797.6499999999999 1153.5 810.6999999999999 1148.0 810.6999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1166.0" y="802.6499999999999" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">6M</text>
+<rect x="1054.0" y="810.6999999999999" width="92" height="78.3" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="1100" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="middle">Process 3</text>
+<path d="M 1148.0 810.6999999999999 C 1153.5 810.6999999999999 1153.5 849.8499999999999 1159.0 849.8499999999999 C 1153.5 849.8499999999999 1153.5 888.9999999999999 1148.0 888.9999999999999" fill="none" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="1166.0" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="start">18M</text>
+<rect x="1054.0" y="888.9999999999999" width="92" height="17.4" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1148.0 888.9999999999999 C 1153.5 888.9999999999999 1153.5 897.6999999999998 1159.0 897.6999999999998 C 1153.5 897.6999999999998 1153.5 906.3999999999999 1148.0 906.3999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1166.0" y="902.6999999999998" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">4M</text>
+<rect x="1051.0" y="625" width="98" height="284.39999999999986" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="1100" y="936.3999999999999" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(g)</text>
+<text x="1100" y="958.3999999999999" fill="#93A0B8" font-size="14" text-anchor="middle">swap out P1</text>
+<rect x="1454.0" y="628" width="92" height="34.8" fill="#28324E" stroke="#5EEAD4" stroke-width="1.5"/>
+<text x="1500" y="641.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">Operating</text>
+<text x="1500" y="656.4" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">System</text>
+<rect x="1454.0" y="662.8" width="92" height="60.89999999999999" fill="#FBBF24" fill-opacity="0.16" stroke="#FBBF24" stroke-width="1.6"/>
+<text x="1500" y="698.25" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="middle">Process 2</text>
+<path d="M 1548.0 662.8 C 1553.5 662.8 1553.5 693.25 1559.0 693.25 C 1553.5 693.25 1553.5 723.6999999999999 1548.0 723.6999999999999" fill="none" stroke="#FBBF24" stroke-width="1.4"/>
+<text x="1566.0" y="698.25" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="start">14M</text>
+<rect x="1454.0" y="723.6999999999999" width="92" height="26.099999999999998" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1548.0 723.6999999999999 C 1553.5 723.6999999999999 1553.5 736.75 1559.0 736.75 C 1553.5 736.75 1553.5 749.8 1548.0 749.8" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1566.0" y="741.75" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">6M</text>
+<rect x="1454.0" y="749.8" width="92" height="34.8" fill="#FB7185" fill-opacity="0.16" stroke="#FB7185" stroke-width="1.6"/>
+<text x="1500" y="772.1999999999999" fill="#FB7185" font-size="13" font-weight="700" text-anchor="middle">Process 4</text>
+<path d="M 1548.0 749.8 C 1553.5 749.8 1553.5 767.1999999999999 1559.0 767.1999999999999 C 1553.5 767.1999999999999 1553.5 784.5999999999999 1548.0 784.5999999999999" fill="none" stroke="#FB7185" stroke-width="1.4"/>
+<text x="1566.0" y="772.1999999999999" fill="#FB7185" font-size="13" font-weight="700" text-anchor="start">8M</text>
+<rect x="1454.0" y="784.5999999999999" width="92" height="26.099999999999998" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1548.0 784.5999999999999 C 1553.5 784.5999999999999 1553.5 797.6499999999999 1559.0 797.6499999999999 C 1553.5 797.6499999999999 1553.5 810.6999999999999 1548.0 810.6999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1566.0" y="802.6499999999999" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">6M</text>
+<rect x="1454.0" y="810.6999999999999" width="92" height="78.3" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="1500" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="middle">Process 3</text>
+<path d="M 1548.0 810.6999999999999 C 1553.5 810.6999999999999 1553.5 849.8499999999999 1559.0 849.8499999999999 C 1553.5 849.8499999999999 1553.5 888.9999999999999 1548.0 888.9999999999999" fill="none" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="1566.0" y="854.8499999999999" fill="#A78BFA" font-size="13" font-weight="700" text-anchor="start">18M</text>
+<rect x="1454.0" y="888.9999999999999" width="92" height="17.4" fill="#5B6782" fill-opacity="0.05" stroke="#5B6782" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M 1548.0 888.9999999999999 C 1553.5 888.9999999999999 1553.5 897.6999999999998 1559.0 897.6999999999998 C 1553.5 897.6999999999998 1553.5 906.3999999999999 1548.0 906.3999999999999" fill="none" stroke="#93A0B8" stroke-width="1.4"/>
+<text x="1566.0" y="902.6999999999998" fill="#93A0B8" font-size="13" font-weight="700" text-anchor="start">4M</text>
+<rect x="1451.0" y="625" width="98" height="284.39999999999986" rx="5" fill="none" stroke="#5B6782" stroke-width="1"/>
+<text x="1500" y="936.3999999999999" fill="#F2F5FB" font-size="20" font-weight="800" text-anchor="middle">(h)</text>
+<text x="1500" y="958.3999999999999" fill="#93A0B8" font-size="14" text-anchor="middle">swap in P2</text>
+<text x="1500" y="980" fill="#FB7185" font-size="15" font-weight="700" text-anchor="middle">16M free — but scattered (external fragmentation)</text>
+<text x="960.0" y="1042" fill="#93A0B8" font-size="18" text-anchor="middle" font-style="italic">As processes load and swap, free memory external to the partitions becomes increasingly fragmented.</text>
+</svg>

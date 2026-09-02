@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1530"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+<pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#5EEAD4" opacity="0.04"/></pattern>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 z" fill="#F2F5FB"/></marker>
+<marker id="arc" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 z" fill="#93A0B8"/></marker>
+<marker id="arc2" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto"><path d="M9 0 L0 4.5 L9 9 z" fill="#93A0B8"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#dots)"/>
+<text x="100" y="94" fill="#5EEAD4" font-size="20" font-weight="600" letter-spacing="6">PARTITIONING · PAGING · SEGMENTATION</text>
+<text x="96" y="168" fill="#F2F5FB" font-size="64" font-weight="800" letter-spacing="-1">Logical Addresses</text>
+<rect x="100" y="188" width="200" height="6" rx="3" fill="url(#rule)"/>
+<text x="100" y="238" fill="#93A0B8" font-size="24">The same byte (relative address 1502) in a 2700-byte process — the bits are just read differently.</text>
+<line x1="150" y1="662.36" x2="1770" y2="662.36" stroke="#FB7185" stroke-width="1" stroke-dasharray="3 7" opacity="0.5"/>
+<text x="150" y="654.36" fill="#FB7185" font-size="13" font-weight="600">same byte · rel 1502</text>
+<text x="390" y="270" fill="#F2F5FB" font-size="19" text-anchor="middle">Relative address = 1502</text>
+<rect x="250.0" y="318" width="280" height="48" rx="6" fill="#0F1730" stroke="#5B6782" stroke-width="1.2"/>
+<text x="262.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="279.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="296.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="313.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="330.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="347.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="364.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="381.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="398.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="415.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="432.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="449.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="466.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="483.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="500.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="517.5" y="349.0" fill="#5EEAD4" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="390" y="308" fill="#5EEAD4" font-size="14" font-weight="700" text-anchor="middle">16-bit address</text>
+<rect x="315.0" y="392" width="150" height="486.0" fill="#BFE8FA" stroke="#7FC6E8" stroke-width="1.6"/>
+<path d="M 315.0 392 h -10 v 486.0 h 10" fill="none" stroke="#5EEAD4" stroke-width="1.6"/>
+<text x="293.0" y="635.0" fill="#5EEAD4" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(-90 293.0 635.0)">User process · 2700 bytes</text>
+<line x1="499.0" y1="392" x2="499.0" y2="662.36" stroke="#5EEAD4" stroke-width="1.4" marker-start="url(#arc2)" marker-end="url(#arc)"/>
+<text x="507.0" y="532.1800000000001" fill="#5EEAD4" font-size="16" font-weight="700" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1502</text>
+<path d="M 532.0 342 H 557.0 V 662.36 H 465.0" fill="none" stroke="#F2F5FB" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="390" y="922.0" fill="#F2F5FB" font-size="22" font-weight="700" text-anchor="middle">(a) Partitioning</text>
+<text x="970" y="256" fill="#F2F5FB" font-size="19" text-anchor="middle">Logical address =</text>
+<text x="970" y="282" fill="#F2F5FB" font-size="19" text-anchor="middle">Page # = 1,  Offset = 478</text>
+<rect x="830.0" y="318" width="280" height="48" rx="6" fill="#0F1730" stroke="#5B6782" stroke-width="1.2"/>
+<text x="842.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="859.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="876.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="893.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="910.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="927.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="944.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="961.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="978.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="995.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1012.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1029.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1046.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1063.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1080.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1097.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<line x1="936.0" y1="318" x2="936.0" y2="366" stroke="#F2F5FB" stroke-width="2"/>
+<text x="885.0" y="308" fill="#A78BFA" font-size="14" font-weight="700" text-anchor="middle">page #</text>
+<text x="1021.0" y="308" fill="#38BDF8" font-size="14" font-weight="700" text-anchor="middle">offset</text>
+<rect x="895.0" y="392.0" width="150" height="184.31999999999994" fill="#BFE8FA" stroke="#7FC6E8" stroke-width="1.6"/>
+<path d="M 895.0 392.0 h -10 v 184.31999999999994 h 10" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="873.0" y="484.15999999999997" fill="#A78BFA" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(-90 873.0 484.15999999999997)">Page 0</text>
+<rect x="895.0" y="576.3199999999999" width="150" height="184.32000000000005" fill="#BFE8FA" stroke="#7FC6E8" stroke-width="1.6"/>
+<path d="M 895.0 576.3199999999999 h -10 v 184.32000000000005 h 10" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="873.0" y="668.48" fill="#A78BFA" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(-90 873.0 668.48)">Page 1</text>
+<rect x="895.0" y="760.64" width="150" height="184.32000000000005" fill="#BFE8FA" stroke="#7FC6E8" stroke-width="1.6"/>
+<path d="M 895.0 760.64 h -10 v 184.32000000000005 h 10" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="873.0" y="852.8" fill="#A78BFA" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(-90 873.0 852.8)">Page 2</text>
+<rect x="895.0" y="878.0" width="150" height="66.96000000000004" fill="#41506E" stroke="#7FC6E8" stroke-width="1.6"/>
+<path d="M 1045.0 878.0 h 12 v 66.96000000000004 h -12" fill="none" stroke="#FB7185" stroke-width="1.6"/>
+<text x="1067.0" y="911.48" fill="#FB7185" font-size="14" font-weight="700" text-anchor="middle" transform="rotate(-90 1067.0 911.48)">internal frag.</text>
+<line x1="1079.0" y1="576.3199999999999" x2="1079.0" y2="662.36" stroke="#38BDF8" stroke-width="1.4" marker-start="url(#arc2)" marker-end="url(#arc)"/>
+<text x="1087.0" y="624.3399999999999" fill="#38BDF8" font-size="16" font-weight="700" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">478</text>
+<path d="M 1112.0 342 H 1137.0 V 662.36 H 1045.0" fill="none" stroke="#F2F5FB" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="970" y="988.96" fill="#F2F5FB" font-size="22" font-weight="700" text-anchor="middle">(b) Paging</text>
+<text x="970" y="1012.96" fill="#93A0B8" font-size="16" text-anchor="middle">page size = 1K</text>
+<text x="1560" y="256" fill="#F2F5FB" font-size="19" text-anchor="middle">Logical address =</text>
+<text x="1560" y="282" fill="#F2F5FB" font-size="19" text-anchor="middle">Segment # = 1,  Offset = 752</text>
+<rect x="1420.0" y="318" width="280" height="48" rx="6" fill="#0F1730" stroke="#5B6782" stroke-width="1.2"/>
+<text x="1432.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1449.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1466.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1483.5" y="349.0" fill="#A78BFA" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1500.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1517.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1534.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1551.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1568.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1585.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1602.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1619.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">1</text>
+<text x="1636.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1653.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1670.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<text x="1687.5" y="349.0" fill="#38BDF8" font-size="21" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">0</text>
+<line x1="1492.0" y1="318" x2="1492.0" y2="366" stroke="#F2F5FB" stroke-width="2"/>
+<text x="1458.0" y="308" fill="#A78BFA" font-size="14" font-weight="700" text-anchor="middle">seg #</text>
+<text x="1594.0" y="308" fill="#38BDF8" font-size="14" font-weight="700" text-anchor="middle">offset</text>
+<rect x="1485.0" y="392.0" width="150" height="135.0" fill="#BFE8FA" stroke="#7FC6E8" stroke-width="1.6"/>
+<path d="M 1485.0 392.0 h -10 v 135.0 h 10" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="1463.0" y="459.5" fill="#A78BFA" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(-90 1463.0 459.5)">Segment 0 · 750 B</text>
+<rect x="1485.0" y="527.0" width="150" height="351.0" fill="#BFE8FA" stroke="#7FC6E8" stroke-width="1.6"/>
+<path d="M 1485.0 527.0 h -10 v 351.0 h 10" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+<text x="1463.0" y="702.5" fill="#A78BFA" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(-90 1463.0 702.5)">Segment 1 · 1950 B</text>
+<line x1="1669.0" y1="527.0" x2="1669.0" y2="662.36" stroke="#38BDF8" stroke-width="1.4" marker-start="url(#arc2)" marker-end="url(#arc)"/>
+<text x="1677.0" y="599.6800000000001" fill="#38BDF8" font-size="16" font-weight="700" font-family="'JetBrains Mono','SF Mono','Consolas','Menlo',monospace">752</text>
+<path d="M 1702.0 342 H 1727.0 V 662.36 H 1635.0" fill="none" stroke="#F2F5FB" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="1560" y="922.0" fill="#F2F5FB" font-size="22" font-weight="700" text-anchor="middle">(c) Segmentation</text>
+<text x="960.0" y="1044" fill="#93A0B8" font-size="18" text-anchor="middle">Partitioning: a flat address. Paging: fixed split → page # + offset (note the wasted tail). Segmentation: variable split → segment # + offset.</text>
+</svg>
