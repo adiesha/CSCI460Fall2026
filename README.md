@@ -18,11 +18,11 @@ Monday, Wednesday, Friday: 08:00am--08:50am in Barnard Hall 108
 |    4   	| Wednesday, September 16, 2026 	|                                 Processor management                                	|                     	|        	|
 |    4   	|   Friday, September 18, 2026  	|                                 Processor management                                	|                     	|        	|
 |    5   	|   Monday, September 21, 2026  	|                               deadlocks and starvation                              	|                     	|        	|
-|    5   	| Wednesday, September 23, 2026 	|             Test 1; one Letter sized cheat sheet is allowed (Tentative)             	|                     	|        	|
+|    5   	| Wednesday, September 23, 2026 	|                                      deadlocks                                      	|                     	|        	|
 |    5   	|   Friday, September 25, 2026  	|                                      deadlocks                                      	|                     	|        	|
 |    6   	|   Monday, September 28, 2026  	|                                      deadlocks                                      	|                     	|        	|
-|    6   	| Wednesday, September 30, 2026 	|                                      deadlocks                                      	|                     	|        	|
-|    6   	|    Friday, October 2, 2026    	|                 Reader writer problem and Producer/Consumer Problem                 	|                     	|        	|
+|    6   	| Wednesday, September 30, 2026 	|                    Reader writer problem and Producer/Consumer Problem               	|                     	|        	|
+|    6   	|    Friday, October 2, 2026    	|                 Test 1; one Letter sized cheat sheet is allowed (Fixed)             	|                     	|        	|
 |    7   	|    Monday, October 5, 2026    	|                                 PThread programming                                 	|                     	|        	|
 |    7   	|   Wednesday, October 7, 2026  	|                   Threads, Concurrency and Mutual Exclusion                          	|                     	|        	|
 |    7   	|    Friday, October 9, 2026    	|                                   File Management                                   	|                     	|        	|
